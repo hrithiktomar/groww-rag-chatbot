@@ -6,6 +6,8 @@ never give investment advice.
 
 > Facts-only. No investment advice.
 
+**Live demo:** <https://groww-rag-chatbot-five.vercel.app>
+
 ## What it does
 
 - Answers factual questions about expense ratio, exit load, minimum SIP, ELSS
