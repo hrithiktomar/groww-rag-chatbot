@@ -1,0 +1,10 @@
+# Full local stack: ingestion, ChromaDB, sentence-transformers, tests, and the
+# FastAPI dev server. Vercel uses requirements.txt instead.
+-r requirements.txt
+uvicorn[standard]==0.55.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+langchain-text-splitters==1.2.0
+pytest==9.2.0

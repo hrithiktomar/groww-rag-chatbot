@@ -1,0 +1,15 @@
+{
+  "collection": "hdfc_mf_faq",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "chunk_count": 10,
+  "source_updated_at": "2026-12-06",
+  "built_at": "2026-12-06T18:23:05Z",
+  "document_hashes": {
+    "hdfc-elss-tax-saver-direct-growth": "sha256:414ba441174195a1d4d9c99bd636e08bfb6067df8379f0e0ba853b9b98702752",
+    "hdfc-flexi-cap-direct-growth": "sha256:0cce6d73519e890aa33d27894bc2786846c1a7bd0c680109d0262fbeaddf8257",
+    "hdfc-large-cap-direct-growth": "sha256:5c5f540178fdf57e431aacdfcaaf4e273ba2e7a3d952582f79524484e24ce862",
+    "hdfc-mid-cap-direct-growth": "sha256:4c9256394e8dd0519f99eff619b3179115758284806587424683919fc4de2284",
+    "hdfc-mutual-funds-amc": "sha256:212084c7573d3250c8e772059d200cb3f7f326638f6c8cdb5a6bd8153ca961b6"
+  }
+}

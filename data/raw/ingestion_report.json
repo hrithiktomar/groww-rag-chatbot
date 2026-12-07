@@ -1,0 +1,12 @@
+{
+  "loaded": [
+    "hdfc-mutual-funds-amc",
+    "hdfc-large-cap-direct-growth",
+    "hdfc-flexi-cap-direct-growth",
+    "hdfc-elss-tax-saver-direct-growth",
+    "hdfc-mid-cap-direct-growth"
+  ],
+  "failed": [],
+  "warnings": [],
+  "ingested_at": "2026-12-06"
+}

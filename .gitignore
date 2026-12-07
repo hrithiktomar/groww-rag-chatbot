@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Generated RAG artifacts are committed so a fresh clone can run tests and the
+# Vercel deployment has its static index. Rebuild with `ingestion.build_index`.
+.vercel/
+data/**/*.part
+models/**/*.part
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

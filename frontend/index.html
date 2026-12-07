@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; form-action 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'"
+    />
+    <meta
+      name="description"
+      content="Facts-only FAQ assistant for selected HDFC Mutual Fund schemes, using five approved public Groww pages."
+    />
+    <title>Groww Fund Facts — HDFC Mutual Fund</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">G</span>
+          <div class="brand-copy">
+            <h1>Groww Fund Facts</h1>
+            <p class="brand-sub">HDFC Mutual Fund · Approved pages only</p>
+          </div>
+        </div>
+        <span class="badge">Facts-only</span>
+      </header>
+
+      <main class="chat" id="chat" tabindex="-1">
+        <section class="welcome" id="welcome">
+          <p class="eyebrow">Facts, not opinions</p>
+          <h2>What would you like to know?</h2>
+          <p class="welcome-copy">
+            Ask about expense ratio, exit load, minimum SIP, lock-in, riskometer,
+            or benchmark for four HDFC Mutual Fund schemes.
+          </p>
+          <div
+            class="examples"
+            id="examples"
+            aria-label="Example questions"
+          ></div>
+        </section>
+
+        <div
+          class="messages"
+          id="messages"
+          aria-live="polite"
+          aria-relevant="additions text"
+        ></div>
+      </main>
+
+      <footer class="composer-wrap">
+        <div class="composer-inner">
+          <form class="composer" id="composer" novalidate>
+            <label class="sr-only" for="message-input"
+              >Ask a factual question about an HDFC Mutual Fund scheme</label
+            >
+            <textarea
+              id="message-input"
+              name="message"
+              rows="1"
+              placeholder="Ask about an HDFC Mutual Fund scheme…"
+              autocomplete="off"
+              autocapitalize="sentences"
+              spellcheck="true"
+              aria-describedby="disclaimer limit"
+            ></textarea>
+            <button
+              type="submit"
+              id="send-button"
+              class="send"
+              aria-label="Send question"
+            >
+              <span aria-hidden="true">↑</span>
+            </button>
+          </form>
+          <div class="composer-meta">
+            <p class="disclaimer" id="disclaimer">
+              Facts-only. No investment advice.
+            </p>
+            <p class="limit" id="limit" aria-live="polite"></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
