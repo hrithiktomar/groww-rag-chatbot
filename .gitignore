@@ -27,3 +27,6 @@ models/**/*.part
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*
