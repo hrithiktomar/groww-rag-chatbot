@@ -13,7 +13,7 @@ __pycache__/
 data/chroma/
 data/raw/
 data/chunks/
-Data/
+docs/
 .env
 .env.*
 !.env.example

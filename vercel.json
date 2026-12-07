@@ -4,7 +4,8 @@
   "functions": {
     "app.py": {
       "maxDuration": 60,
-      "excludeFiles": "{.venv/**,venv/**,tests/**,__pycache__/**,**/__pycache__/**,.pytest_cache/**,data/chroma/**,data/raw/**,data/chunks/**,Data/**,*.md,scripts/**}"
+      "includeFiles": "{models/**,data/static_index.json,frontend/**}",
+      "excludeFiles": "{.venv,venv,.git,__pycache__,tests,docs,data/chroma,data/raw,data/chunks}/**"
     }
   }
 }
